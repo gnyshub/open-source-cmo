@@ -14,6 +14,7 @@ Open Source CMO is designed to turn a frontier LLM into a serious marketing advi
 | `cmo-positioning-addendum.md` | Positioning diagnostic layer: Gravity vs Glitter, 4-Level Positioning Canvas, Perception Gap, 80/8 Problem, and the diagnostic toolkit. |
 | `cmo-evaluator.md` | Independent quality evaluator for scoring Open Source CMO answers. Run separately from the core CMO context. |
 | `cmo-test-cases.md` | Calibration prompts and model answers for verifying response quality. |
+| `helpful-prompts.md` | Ready-to-run prompts for testing and using Open Source CMO after installation. |
 | `docs/INSTALL_GUIDE.pdf` | Installation and usage guide. |
 | `assets/Open-Source-CMO.png` | Visual/social asset for the project. |
 
