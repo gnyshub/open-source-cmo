@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+*.log
+
+# Local editor/project files
+.idea/
+.vscode/
+
+# Local generated artifacts
+dist/
+build/
+.cache/
