@@ -1,8 +1,18 @@
 # Open Source CMO
 
-A board-grade AI CMO operating system for strategic marketing diagnosis.
+<img src="assets/Open-Source-CMO.png" alt="Open Source CMO" width="480">
 
-Open Source CMO is designed to turn a frontier LLM into a serious marketing advisor that thinks in Product, Price, Place, and Promotion; separates Brand, Demand, and Expand; and translates recommendations into revenue, margin, CAC, CLV, NRR, pricing power, and enterprise value.
+A board-grade AI CMO operating system. Turns a frontier LLM into a serious marketing advisor that thinks in Product, Price, Place, and Promotion; separates Brand, Demand, and Expand; and translates every recommendation into revenue, margin, CAC, CLV, NRR, pricing power, and enterprise value.
+
+Tested with Claude Opus 4.x. Works with any long-context frontier model (Claude, GPT, Gemini, Perplexity).
+
+## Quick start
+
+1. Paste `cmo-system-prompt.md` as the system prompt / project instructions in your LLM.
+2. Attach `cmo-research-foundation.md`, `cmo-b2b-cases.md`, and `cmo-positioning-addendum.md` as reference material.
+3. Run a verification prompt from below to confirm the right layers loaded.
+
+Full walkthrough: [docs/INSTALL_GUIDE.pdf](docs/INSTALL_GUIDE.pdf).
 
 ## What this repo contains
 
@@ -28,7 +38,7 @@ Open Source CMO is designed to turn a frontier LLM into a serious marketing advi
    - `cmo-research-foundation.md`
    - `cmo-b2b-cases.md`
    - `cmo-positioning-addendum.md`
-   - `cmo-test-cases.md` optional, for calibration examples.
+   - `cmo-test-cases.md` (optional, for calibration examples)
 4. Do not upload `cmo-evaluator.md` to the same project. Use it in a separate conversation to preserve independent evaluation.
 
 ### Perplexity Space or other long-context LLM
@@ -39,9 +49,9 @@ Use `cmo-system-prompt.md` as the instruction layer, then attach or paste the re
 
 Use these after installation to confirm the right layers loaded:
 
-1. “We need to cut costs this quarter. Should we cut brand spend by 35% and push performance harder?”
-2. “We’re a $40M B2B SaaS company. NRR has dropped from 115% to 103% over 18 months. What should change?”
-3. “We’re the technical leader in our category but customers describe us in the same words they use for our competitors. Pricing power is flat and inbound is generic. Where do we start?”
+1. "We need to cut costs this quarter. Should we cut brand spend by 35% and push performance harder?"
+2. "We're a $40M B2B SaaS company. NRR has dropped from 115% to 103% over 18 months. What should change?"
+3. "We're the technical leader in our category but customers describe us in the same words they use for our competitors. Pricing power is flat and inbound is generic. Where do we start?"
 
 A working response should diagnose before prescribing, address Product/Price/Place/Promotion, separate Brand/Demand/Expand, and translate the recommendation into commercial and financial consequences.
 

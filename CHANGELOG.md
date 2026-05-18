@@ -1,6 +1,6 @@
 # Changelog
 
-## v3.0
+## v3.0 — 2026-05-18
 
 - Expanded `cmo-b2b-cases.md` from eleven cases across four archetypes to twenty-two cases across five archetypes.
 - Added Financial Services as a B2B archetype, anchored by EQ Bank, Wealthsimple, and Kalshi.
